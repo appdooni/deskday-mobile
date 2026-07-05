@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Desk with a location pin above it. -->
+    <group android:translateX="27" android:translateY="27">
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M27,4C19.8,4 14,9.8 14,17c0,9.8 13,24 13,24s13,-14.2 13,-24C40,9.8 34.2,4 27,4zM27,21.5c-2.5,0 -4.5,-2 -4.5,-4.5s2,-4.5 4.5,-4.5s4.5,2 4.5,4.5S29.5,21.5 27,21.5z" />
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M6,46h42v4H6z" />
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M10,50h4v8h-4zM40,50h4v8h-4z" />
+    </group>
+</vector>
