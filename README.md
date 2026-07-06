@@ -6,10 +6,9 @@ Android *and* iOS.**
 DeskDay quietly notices whether you're working from the Office, from Home,
 or somewhere else — by recognizing the *places* you work from — and turns
 that into timelines, timesheets, attendance summaries, and compliance
-reports. This is the Kotlin Multiplatform rewrite of
-[deskday-android](https://github.com/appdooni/deskday-android), sharing the
-domain logic **and the entire Compose Multiplatform UI** across both
-platforms. Companion to [DeskDay for macOS](https://github.com/appdooni/deskday).
+reports. Built with Kotlin Multiplatform and Compose Multiplatform, sharing
+the domain logic **and the entire UI** across both platforms. Companion to
+[DeskDay for macOS](https://github.com/appdooni/deskday).
 
 ```
 08:15  Home
